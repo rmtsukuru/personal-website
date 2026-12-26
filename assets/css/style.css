@@ -149,6 +149,30 @@ header nav.menu .sub-menu li {
     padding: 7px 0;
 }
 
+@media (max-width: 999px) {
+    body > header {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 699px) {
+    header nav.menu > ul {
+        margin: 0 15px;
+    }
+
+    header nav.menu > ul > li {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 499px) {
+    header nav.menu > ul > li {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+}
+
 main {
     min-height: calc(100vh - 500px);
     padding: 0 10px;

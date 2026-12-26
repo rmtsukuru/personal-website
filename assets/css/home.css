@@ -8,3 +8,15 @@
     height: 100%;
 }
 
+@media (max-width: 999px) {
+    .welcome-image {
+        float: none;
+        margin-bottom: 30px;
+    }
+
+    .welcome-image .photo-section img {
+        margin: 0 auto;
+        display: block;
+    }
+}
+
