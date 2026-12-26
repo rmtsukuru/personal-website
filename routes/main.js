@@ -15,6 +15,7 @@ router.get("/", (req, res) => {
     ...req.data,
     title: "Samantha Randolph",
     stylesheets: ["home"],
+    message: "More coming soon!",
   };
   res.render("index", data);
 });
